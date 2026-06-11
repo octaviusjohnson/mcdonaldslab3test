@@ -1,0 +1,145 @@
+/* CSS for Customer Information Page */
+/* Octavius Johnson */
+
+body {
+   background-color: rgb(157, 65, 65);
+}
+
+header h1 {
+   color: rgb(237, 212, 143);
+   font-size: 60px;
+   text-align: center;
+}
+
+header h3 {
+   color: rgb(237, 212, 143);
+   font-size: 20px;
+}
+
+header nav a {
+   color: rgb(255, 255, 255);
+}
+
+header nav a:hover {
+   color: rgb(148, 192, 231);
+}
+
+main li{
+   color: rgb(237, 212, 143);
+   font-size: 30px;
+   line-height: 2.5;
+}
+
+table, th, td {
+border: 1px solid #333;
+}
+
+th, td {
+padding: 10px;
+text-align: center;
+}
+
+table {
+   background-color: rgb(255, 255, 255);
+   width: 80%;
+   border-collapse: collapse;
+   margin-top: 20px;
+}
+
+form { /* Targets form elements */
+   background-color: white; /* Sets a white form background */
+   max-width: 800px;
+   margin: 25px auto; /* Centers the form and adds vertical spacing */
+   padding: 25px; /* Adds space inside the form */
+   border-radius: 10px; /* Rounds the form corners */
+   box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* Adds a subtle shadow */
+}
+
+form h2 { /* Targets h2 headings inside forms */
+   margin-top: 0; /* Removes top margin */
+   text-align: center; /* Centers the heading */
+}
+
+label { /* Targets label elements */
+   display: block; /* Places each label on its own line */
+   margin-top: 12px; /* Adds space above labels */
+   margin-bottom: 5px; /* Adds space below labels */
+   font-weight: bold; /* Makes label text bold */
+}
+
+input { /* Targets input elements */
+   width: 100%; /* Makes inputs fill their container width */
+   padding: 10px; /* Adds space inside inputs */
+   border: 1px solid #bbb; /* Adds a light gray border */
+   border-radius: 5px; /* Rounds input corners */
+   box-sizing: border-box; /* Includes padding and border in total width */
+   font-size: 16px; /* Sets input text size */
+}
+
+input:focus { /* Targets focused input fields */
+   outline: none; /* Removes the default browser outline */
+   border-color: rgb(237, 212, 143);
+   box-shadow: 0 0 5px rgba(139,94,60,0.4); /* Adds a glow effect around the input */
+}
+
+input[list] { /* Targets input elements with a list attribute */
+background-color: #e4eff9; /* Sets a very light cream background */
+}
+
+button {
+   font-family: "Times New Roman", serif;
+   font-weight: bold;
+   background-color: white;
+   color: black;
+
+   border: none;
+   border-radius: 8px;
+
+   padding: 12px 100px;
+
+   display: block;
+   margin: auto;
+
+   font-size: 1.75rem;
+   cursor: pointer;
+
+   transition: background-color 0.3s ease,
+               transform 0.2s ease;}
+
+button:hover {
+   transform: scale(1.1);
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+  /* Stack menu columns vertically */
+  .menu-columns {
+    flex-direction: column;
+  }
+
+  /* Header layout for phones */
+  header {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  /* Smaller logos on mobile */
+  .logo {
+    width: 70px;
+    margin-bottom: 10px;
+  }
+
+  /* Navigation links stack nicely */
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  /* Slightly smaller menu text */
+  .menu-list li {
+    font-size: 16px;
+  }
+}

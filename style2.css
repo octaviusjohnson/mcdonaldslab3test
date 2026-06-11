@@ -1,0 +1,91 @@
+/* CSS for Contact Page */
+/* Octavius Johnson */
+
+body {
+   background-color: rgb(157, 65, 65);
+}
+
+header h1 {
+   color: rgb(237, 212, 143);
+   font-size: 60px;
+}
+
+header h3 {
+   color: rgb(237, 212, 143);
+   font-size: 20px;
+}
+
+header nav a {
+   color: rgb(255, 255, 255);
+}
+
+header nav a:hover {
+   color: rgb(148, 192, 231);
+}
+
+main li{
+   color: rgb(237, 212, 143);
+   font-size: 30px;
+   line-height: 2.5;
+}
+
+iframe {
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+table, th, td {
+border: 1px solid #333;
+}
+
+th, td {
+padding: 10px;
+text-align: center;
+}
+
+table {
+   background-color: rgb(255, 255, 255);
+   width: 80%;
+   border-collapse: collapse;
+   margin-top: 20px;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+  /* Stack menu columns vertically */
+  .menu-columns {
+    flex-direction: column;
+  }
+
+  /* Header layout for phones */
+  header {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  main li{
+   color: rgb(237, 212, 143);
+   font-size: 20px;
+   line-height: 2.5;
+  }
+
+  /* Smaller logos on mobile */
+  .logo {
+    width: 70px;
+    margin-bottom: 10px;
+  }
+
+  /* Navigation links stack nicely */
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  /* Slightly smaller menu text */
+  .menu-list li {
+    font-size: 16px;
+  }
+}

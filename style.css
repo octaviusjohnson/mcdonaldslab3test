@@ -1,0 +1,91 @@
+/* CSS for Home Page */
+/* Octavius Johnson */
+body {
+   background-color: rgb(148, 192, 231);
+}
+
+header {
+   background-color: rgb(171, 63, 63);
+   color: rgb(237, 212, 143);
+   text-align: center;
+   padding: 10px;
+}
+
+header h1 {
+   font-size: 80px;
+}
+
+header h3 {
+   font-size: 20px;
+}
+
+header nav a {
+   color: rgb(255, 255, 255);
+}
+
+header nav a:hover {
+   color: rgb(148, 192, 231);
+}
+
+main img {
+   display: block;
+   margin: auto;
+}
+
+iframe {
+  display: block;
+  margin: auto;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+main p {
+   background-color: rgb(171, 63, 63);
+   color: rgb(237, 212, 143);
+   font-size: 30px;
+   text-align: center;
+   padding: 20px;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+  /* Stack menu columns vertically */
+  .menu-columns {
+    flex-direction: column;
+  }
+
+  /* Header layout for phones */
+  header {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  header h1 {
+   font-size: 60px;
+  }
+
+  img {
+   max-width: 100%;
+   height: auto;
+  }
+
+  /* Smaller logos on mobile */
+  .logo {
+    width: 70px;
+    margin-bottom: 10px;
+  }
+
+  /* Navigation links stack nicely */
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  /* Slightly smaller menu text */
+  .menu-list li {
+    font-size: 16px;
+  }
+}

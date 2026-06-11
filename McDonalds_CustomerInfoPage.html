@@ -1,0 +1,72 @@
+<!-- Octavius Johnson  -->
+<!DOCTYPE html>               <!-- Tell web browser to render this page in "standard mode" (HTML5) -->
+<html lang ="en">                              <!-- Start of html tag, attribute lang  -->
+   <head>                                      <!-- Start of head tag  -->
+      <!-- Makes page responsive on mobile -->
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>McDonald's Customer Information Page</title>               <!-- Window Bar Title -->
+      <link rel="stylesheet" href="style4.css">          <!-- Link to CSS file -->
+   </head>                                     <!-- End of head tag  -->
+   <body>                                      <!-- Start of body tag (What you see)  -->
+      <header>
+         <h3> Navigation </h3>
+         <nav>
+         <a href="index.html">Home Page</a>
+         <a href="McDonalds_ContactPage_3CSS.html">Contact Page</a>
+         <a href="McDonalds_MenuPage_3CSS.html">Menu Page</a>
+         <a href="McDonalds_CustomerInfoPage.html">Customer Information</a>
+         </nav>
+         <h1 id="title">Create an Account!</h1>       <!-- Header tag -->
+      </header>
+      <main>                                   <!-- Main tag -->
+         <form id="form1">
+            <h2> Customer Contact Information </h2>
+            <label for="fname">First Name</label>
+            <input id="fname" type="text" placeholder="First Name" name="fname">
+            <label for="lname">Last Name</label>
+            <input id="lname" type="text" placeholder="Last Name" name="lname">
+            <label for="email">Email Address</label>
+            <input id="email" type="text" placeholder="example@gmail.com" name="email">
+            <label for="pword">Password</label>
+            <input id="pword" type="password" placeholder="Password" name="pword">
+         </form>
+         <form id="form2">
+            <h2> Customer Survey </h2>
+            <label> Favorite McDonald's Breakfast Item </label>
+            <input list="breakfasts" id="breakfast">
+            <datalist id="breakfasts">
+               <option value="Egg McMuffin">
+               <option value="Big Breakfast with Hotcakes">
+               <option value="Hash Browns">
+               <option value="Sausage Burrito Meal">
+            </datalist>
+            <label> Favorite McDonald's Burger </label>
+            <input list="burgers" id="burger">
+            <datalist id="burgers">
+               <option value="Big Mac">
+               <option value="Quarter Pounder with Cheese">
+               <option value="McDouble">
+               <option value="Cheeseburger">
+            </datalist>
+            <label> Favorite McDonald's Side </label>
+            <input list="sides" id="side">
+            <datalist id="sides">
+               <option value="World Famous Fries">
+               <option value="Apple Slices">
+            </datalist>
+            <label> Favorite McDonald's Drink </label>
+            <input list="drinks" id="drink">
+            <datalist id="drinks">
+               <option value="1% Low Fat Milk Jug">
+               <option value="Sweet Tea">
+               <option value="Dasani Water">
+               <option value="Strawberry Banana Smoothie">
+            </datalist>
+         </form>
+         <button id="submitButton" type="button">
+            Submit
+         </button>
+      </main>
+      <script src="script.js"></script>
+   </body>                                     <!-- End of body tag -->
+</html>                                        <!-- End of html tag  -->
